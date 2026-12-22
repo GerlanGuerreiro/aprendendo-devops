@@ -5,7 +5,7 @@
 - **LinkedIn:** [linkedin.com/in/gerlan-guerreiro-damasceno-4b4291145](https://www.linkedin.com/in/gerlan-guerreiro-damasceno-4b4291145/)
 - **Formação:** Tecnólogo em ADS (FAMETRO) / Técnico em Eletrônica Digital (FUCAPI)
 - **Stack Atual:** Python (Intermediário), Shell Script, Java, C, Linux Desktop.
-- **Objetivo:** Primeira vaga em DevOps / Backend.
+- **Objetivo:** Administração de sistemas Linux e infraestrutura.
 - **Ferramenta de Estudo Principal:** Claude Code (CLI Agent) com foco em Terminal.
 
 ## 🎯 Filosofia do Projeto
