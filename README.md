@@ -1,6 +1,6 @@
 # 🛠️ Trilha de Aprendizado DevOps
 
-> Diário técnico da minha jornada prática rumo à primeira vaga em DevOps/Backend — do controle de versão à infraestrutura em produção.
+> Diário técnico da minha prática em Linux, redes e infraestrutura — do controle de versão aos contêineres.
 
 **Gerlan Guerreiro Damasceno** · Manaus, AM · [GitHub](https://github.com/GerlanGuerreiro) · [LinkedIn](https://www.linkedin.com/in/gerlan-guerreiro-damasceno-4b4291145/)
 
